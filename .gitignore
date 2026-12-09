@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*serviceAccount*.json
+*service-account*.json
+credentials.json
+node_modules/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/private/
+data/raw/
+.DS_Store
